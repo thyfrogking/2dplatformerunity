@@ -43,7 +43,6 @@ GameObject:
   - component: {fileID: 6598401854232820291}
   - component: {fileID: 5088875064416197011}
   - component: {fileID: 8276080121648969343}
-  - component: {fileID: 1957634782006786753}
   - component: {fileID: 8345893354684263618}
   m_Layer: 0
   m_Name: coinicon
@@ -164,18 +163,6 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 1.15, y: 0.61}
   m_Direction: 0
---- !u!114 &1957634782006786753
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5690517510253416086}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3d9d5b9d017abf42845110d5c04ac6d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::kill_script
 --- !u!114 &8345893354684263618
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -188,5 +175,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b10d6173e9759934abb665bcfb2d0d02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::collectable
-  Score: 0
   value: 1

@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class kill_script : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    
     void Start()
     {
         
@@ -21,8 +21,9 @@ public class kill_script : MonoBehaviour
 
         if (collision.CompareTag("Player"))
         {
-            
-           Destroy(transform.parent.gameObject);
+
+            playerstats playerhealth = collision.gameObject.GetComponent<playerstats>();
+            playerhealth.playerhealth -= 1;
         }
     }
 }
