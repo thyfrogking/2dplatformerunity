@@ -44,6 +44,7 @@ public class patrolling : MonoBehaviour
 
         if (collision.CompareTag("Player"))
         {
+            
             playerstats playerhealth = collision.gameObject.GetComponent<playerstats>();
             playerhealth.playerhealth -= 1;
         }
