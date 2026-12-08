@@ -5,7 +5,8 @@ public class fallingplatform : MonoBehaviour
 {
     public float fallWait = 0.5f;
     public float destroyWait = 1.0f;
-
+    public float respawnWait = 1.0f;
+    public Vector2 respawnpoint;
     bool isFalling;
     Rigidbody2D rb;
     void Start()
@@ -29,7 +30,9 @@ public class fallingplatform : MonoBehaviour
         isFalling = true;
         yield return new WaitForSeconds(fallWait);
         rb.bodyType = RigidbodyType2D.Dynamic;
-        Destroy(gameObject, destroyWait);
+        
+        
+
     }
 
 
