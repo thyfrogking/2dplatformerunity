@@ -30,7 +30,7 @@ public class playerstats : MonoBehaviour
     void Update()
     {
 
-        if (playerhealth == 0)
+        if (playerhealth <= 0)
         {
             transform.position = CurrentCheckpoint;
              playerhealth = maxplayerhealth;

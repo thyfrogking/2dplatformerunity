@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class fallingplatform : MonoBehaviour
@@ -25,13 +26,31 @@ public class fallingplatform : MonoBehaviour
     }
 
 
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (isFalling && collision.gameObject.CompareTag("Player"))
+        {
+            StartCoroutine(Rise());
+            
+        }
+    }
+
+    private IEnumerator Rise()
+    {
+        yield return new WaitForSeconds(respawnWait);
+        isFalling = false;
+        rb.bodyType = RigidbodyType2D.Static;
+        transform.position = respawnpoint;
+    }
+
+
     private IEnumerator Fall()
     {
         isFalling = true;
         yield return new WaitForSeconds(fallWait);
         rb.bodyType = RigidbodyType2D.Dynamic;
-        
-        
+       
+
 
     }
 

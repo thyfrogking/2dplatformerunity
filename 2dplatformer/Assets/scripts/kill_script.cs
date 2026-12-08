@@ -23,7 +23,7 @@ public class kill_script : MonoBehaviour
         {
 
             playerstats playerhealth = collision.gameObject.GetComponent<playerstats>();
-            playerhealth.playerhealth -= 1;
+            playerhealth.playerhealth -= 3;
         }
     }
 }
