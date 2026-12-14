@@ -381,7 +381,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 37.3, y: 17.4}
+  m_AnchoredPosition: {x: 37.3, y: 16.6}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &63571690
@@ -417,7 +417,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'coins found:    /15'
+  m_Text: 'coins found:      /20'
 --- !u!222 &63571691
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2548,10 +2548,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7884576029328863254, guid: 02d828a843fbc1547bc9acf4d7629ac2, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2455393875087479084, guid: 02d828a843fbc1547bc9acf4d7629ac2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 793283960}
   m_SourcePrefab: {fileID: 100100000, guid: 02d828a843fbc1547bc9acf4d7629ac2, type: 3}
 --- !u!1 &641488221
 GameObject:
@@ -398251,6 +398255,23 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8e522f618c5046f4e9c69651cc9a39ca, type: 3}
+--- !u!1 &793283955 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2455393875087479084, guid: 02d828a843fbc1547bc9acf4d7629ac2, type: 3}
+  m_PrefabInstance: {fileID: 638575448}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &793283960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 793283955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e45952ceaef1864790523dcbf1ccfe4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::end
 --- !u!1001 &805021651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -399686,11 +399707,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1286873314720143387, guid: 5cd3159d88fa1e4439c30e031e8550c8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 194.8
+      value: 3.2
       objectReference: {fileID: 0}
     - target: {fileID: 1286873314720143387, guid: 5cd3159d88fa1e4439c30e031e8550c8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 132.9
+      value: 3.6
       objectReference: {fileID: 0}
     - target: {fileID: 1286873314720143387, guid: 5cd3159d88fa1e4439c30e031e8550c8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -399891,7 +399912,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 91.4, y: 32.7}
+  m_AnchoredPosition: {x: 89.7, y: 32.7}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1119425199
